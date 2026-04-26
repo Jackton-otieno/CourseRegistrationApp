@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand -->
+    <color name="primary">#1A3A6E</color>          <!-- UoN deep navy -->
+    <color name="primary_dark">#0F2247</color>
+    <color name="primary_light">#2E5FAE</color>
+    <color name="accent">#C8A84B</color>            <!-- UoN gold accent -->
+
+    <!-- UI -->
+    <color name="background">#F4F6FB</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="divider">#EBEBEB</color>
+    <color name="info_background">#EEF3FB</color>
+    <color name="info_text">#1A3A6E</color>
+
+    <!-- Text -->
+    <color name="text_primary">#1C2434</color>
+    <color name="text_secondary">#7B8BAA</color>
+    <color name="hint_color">#AABBD0</color>
+
+    <!-- Status -->
+    <color name="success">#27AE60</color>
+    <color name="error">#E53935</color>
+
+    <!-- System -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

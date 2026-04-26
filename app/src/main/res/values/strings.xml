@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Course Registration - UoN</string>
+    <string name="btn_home">Home</string>
+    <string name="btn_done">Done</string>
+    <string name="btn_register">Register Now</string>
+    <string name="portal_note">Note: Please visit the Dept. of Computing and Informatics at Chiromo Campus or confirm via the Student Portal.</string>
+    <string name="title_main">Course Registration</string>
+    <string name="title_confirmation">Registration Confirmed</string>
+    <string name="hint_student_id">e.g. C02-0001/2022</string>
+    <string name="label_student_info">Student Information</string>
+    <string name="label_student_id">Student ID</string>
+    <string name="label_course_selection">Select Course Units</string>
+    <string name="label_max_units">You may select all available units</string>
+    <string name="label_registration_details">Registration Details</string>
+    <string name="label_registered_courses">Registered Courses</string>
+    <string name="label_date_time">Date/Time</string>
+    <string name="university_name">University of Nairobi</string>
+    <string name="dept_name">Dept. of Computing and Informatics</string>
+    <string name="academic_year">Academic Year 2024/2025 - Semester II</string>
+    <string name="success_message">Registration Successful!</string>
+    <string name="success_subtitle">You have been enrolled in the courses below</string>
+</resources>
